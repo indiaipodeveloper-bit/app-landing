@@ -1755,7 +1755,7 @@ body {
 
 .business-features-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 28px;
   align-items: start;
 }
@@ -1851,7 +1851,7 @@ body {
 
 .business-feature-card-front p {
   margin: 0;
-  max-width: 230px;
+  max-width: 270px;
   font-size: 15px;
   line-height: 1.65;
   color: #62666d;
