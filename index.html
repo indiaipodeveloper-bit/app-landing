@@ -1,871 +1,779 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- <meta name="robots" content="noindex, nofollow" /> -->
 
-    <title>INDIA IPO — India's First IPO Execution App</title>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- <meta name="robots" content="noindex, nofollow" /> -->
 
-    <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
+  <title>INDIA IPO — India's First IPO Execution App</title>
 
-  <body>
-    <!-- =========================================
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <!-- =========================================
         SECTION 1 - HERO SECTION
     ========================================= -->
-    <section class="hero">
-      <!-- Background Video -->
-      <video
-        class="hero-video"
-        autoplay
-        muted
-        loop
-        playsinline
-        poster="assets/video-poster.webp"
-      >
-        <source src="assets/hero-video.mp4" type="video/webm" />
-      </video>
+  <section class="hero">
+    <!-- Background Video -->
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/video-poster.webp">
+      <source src="assets/hero-video.mp4" type="video/webm" />
+    </video>
 
-      <!-- Dark cinematic overlay -->
-      <div class="hero-overlay"></div>
+    <!-- Dark cinematic overlay -->
+    <div class="hero-overlay"></div>
 
-      <!-- Hero Content -->
-      <section class="hero-content">
-        <!-- Logo -->
-        <div class="logo-wrapper">
-          <img
-            src="https://api.indiaipo.in/api/logo"
-            alt="INDIA IPO"
-            class="logo"
-          />
-        </div>
+    <!-- Hero Content -->
+    <section class="hero-content">
+      <!-- Logo -->
+      <div class="logo-wrapper">
+        <img src="https://api.indiaipo.in/api/logo" alt="INDIA IPO" class="logo" />
+      </div>
 
-        <!-- Tagline -->
-        <h1 class="tagline">
-          India's First
-          <span>IPO Execution App</span>
-        </h1>
+      <!-- Tagline -->
+      <h1 class="tagline">
+        India's First
+        <span>IPO Execution App</span>
+      </h1>
 
-        <!-- Supporting text -->
-        <p class="hero-description">
-          Your gateway to IPOs, market insights and opportunities shaping
-          India's financial future.
-        </p>
+      <!-- Supporting text -->
+      <p class="hero-description">
+        Your gateway to IPOs, market insights and opportunities shaping
+        India's financial future.
+      </p>
 
-        <!-- App buttons -->
-        <div class="app-buttons">
-          <!-- App Store -->
-          <a
-            target="_blank"
-            href="https://apps.apple.com/us/app/india-ipo/id6753787520"
-            class="store-button"
-            id="appStoreButton"
-            aria-label="Download INDIA IPO on the App Store"
-          >
-            <img src="assets/app-store.png" alt="Download on the App Store" />
-          </a>
+      <!-- App buttons -->
+      <div class="app-buttons">
+        <!-- App Store -->
+        <a target="_blank" href="https://apps.apple.com/us/app/india-ipo/id6753787520" class="store-button"
+          id="appStoreButton" aria-label="Download INDIA IPO on the App Store">
+          <img src="assets/app-store.png" alt="Download on the App Store" />
+        </a>
 
-          <!-- Google Play -->
-          <a
-            target="_blank"
-            href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
-            class="store-button"
-            id="playStoreButton"
-            aria-label="Get INDIA IPO on Google Play"
-          >
-            <img src="assets/google-play.png" alt="Get it on Google Play" />
-          </a>
-        </div>
-      </section>
-
-      <!-- Bottom scroll indicator -->
-      <a href="#ipo-section" class="scroll-indicator scroll-bounce">
-        <span style="display: flex; gap: 5px">
-          Explore INDIA IPO
-          <img width="15px" src="assets/down-arrow.svg" alt="down-arrow" />
-        </span>
-      </a>
+        <!-- Google Play -->
+        <a target="_blank" href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
+          class="store-button" id="playStoreButton" aria-label="Get INDIA IPO on Google Play">
+          <img src="assets/google-play.png" alt="Get it on Google Play" />
+        </a>
+      </div>
     </section>
 
-    <!-- =========================================
+    <!-- Bottom scroll indicator -->
+    <a href="#ipo-section" class="scroll-indicator scroll-bounce">
+      <span style="display: flex; gap: 5px">
+        Explore INDIA IPO
+        <img width="15px" src="assets/down-arrow.svg" alt="down-arrow" />
+      </span>
+    </a>
+  </section>
+
+  <!-- =========================================
         SECTION 2 — IPO DISCOVERY / STATS
     ========================================= -->
 
-    <section id="ipo-section" class="ipo-section">
-      <!-- Floating visual elements -->
-      <div class="ipo-floating-assets" aria-hidden="true">
-        <!-- <img src="assets/ipo-file.png" alt="" class="ipo-float ipo-float-1" /> -->
+  <section id="ipo-section" class="ipo-section">
+    <!-- Floating visual elements -->
+    <div class="ipo-floating-assets" aria-hidden="true">
+      <!-- <img src="assets/ipo-file.png" alt="" class="ipo-float ipo-float-1" /> -->
 
-        <img
-          src="assets/jigyasa-bot.png"
-          alt=""
-          class="ipo-float ipo-float-2"
-        />
+      <img src="assets/jigyasa-bot.png" alt="" class="ipo-float ipo-float-2" />
 
-        <img src="assets/rupee.png" alt="" class="ipo-float ipo-float-3" />
+      <img src="assets/rupee.png" alt="" class="ipo-float ipo-float-3" />
 
-        <img src="assets/ipo-start.png" alt="" class="ipo-float ipo-float-4" />
+      <img src="assets/ipo-start.png" alt="" class="ipo-float ipo-float-4" />
 
-        <!-- <img src="assets/stock-arrow.png" alt="" class="ipo-float ipo-float-5" /> -->
+      <!-- <img src="assets/stock-arrow.png" alt="" class="ipo-float ipo-float-5" /> -->
+    </div>
+
+    <div class="ipo-section-inner">
+      <!-- Main statement -->
+
+      <div class="ipo-story">
+        <span class="section-eyebrow"> THE FUTURE OF BUSINESS GROWTH </span>
+
+        <h2>
+          Your IPO Journey
+          <span>Simplified</span>
+        </h2>
+
+        <p class="ipo-story-description">
+          From understanding IPO readiness to planning, preparing and
+          navigating the listing journey, INDIA IPO brings the essential
+          tools, knowledge and guidance together in one platform.
+        </p>
       </div>
 
-      <div class="ipo-section-inner">
-        <!-- Main statement -->
+      <!-- Stats -->
 
-        <div class="ipo-story">
-          <span class="section-eyebrow"> THE FUTURE OF BUSINESS GROWTH </span>
+      <div class="ipo-stats">
+        <!-- Stat 1 -->
 
-          <h2>
-            Your IPO Journey
-            <span>Simplified</span>
-          </h2>
+        <div class="ipo-stat">
+          <div class="ipo-stat-number">
+            <span class="counter" data-target="140">0</span><span>+</span>
+          </div>
 
-          <p class="ipo-story-description">
-            From understanding IPO readiness to planning, preparing and
-            navigating the listing journey, INDIA IPO brings the essential
-            tools, knowledge and guidance together in one platform.
-          </p>
+          <p>IPOs</p>
         </div>
 
-        <!-- Stats -->
+        <!-- Stat 2 -->
 
-        <div class="ipo-stats">
-          <!-- Stat 1 -->
-
-          <div class="ipo-stat">
-            <div class="ipo-stat-number">
-              <span class="counter" data-target="140">0</span><span>+</span>
-            </div>
-
-            <p>IPOs</p>
+        <div class="ipo-stat">
+          <div class="ipo-stat-number">
+            <span class="counter" data-target="9000">0</span><span>+</span>
           </div>
 
-          <!-- Stat 2 -->
-
-          <div class="ipo-stat">
-            <div class="ipo-stat-number">
-              <span class="counter" data-target="9200">0</span><span>+</span>
-            </div>
-
-            <p>Successful consultancies</p>
-          </div>
-
-          <!-- Stat 3 -->
-
-          <div class="ipo-stat">
-            <div class="ipo-stat-number">
-              <span class="counter" data-target="8">0</span><span>+</span>
-            </div>
-
-            <p>Years of experience</p>
-          </div>
+          <p>Successful consultancies</p>
         </div>
 
-        <!-- Bottom statement -->
+        <!-- Stat 3 -->
 
-        <div class="ipo-bottom-line">
-          <span class="ipo-line"></span>
+        <div class="ipo-stat">
+          <div class="ipo-stat-number">
+            <span class="counter" data-target="8">0</span><span>+</span>
+          </div>
 
-          <p>
-            Built for promoters and business owners ready to move
-            <strong>from ambition to a stronger, market-ready business.</strong>
-          </p>
-
-          <span class="ipo-line"></span>
+          <p>Years of experience</p>
         </div>
       </div>
-    </section>
 
-    <!-- =========================================
+      <!-- Bottom statement -->
+
+      <div class="ipo-bottom-line">
+        <span class="ipo-line"></span>
+
+        <p>
+          Built for promoters and business owners ready to move
+          <strong>from ambition to a stronger, market-ready business.</strong>
+        </p>
+
+        <span class="ipo-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
         SECTION 3 — WHAT'S WAITING FOR YOU
     ========================================= -->
 
-    <section class="app-features-section">
-      <div class="app-features-inner">
-        <!-- Heading -->
-        <div class="app-features-heading">
-          <h2>
-            What <span>INDIA IPO</span> Brings
-            <br />
-            To Your Business
-          </h2>
+  <section class="app-features-section">
+    <div class="app-features-inner">
+      <!-- Heading -->
+      <div class="app-features-heading">
+        <h2>
+          What <span>INDIA IPO</span> Brings
+          <br />
+          To Your Business
+        </h2>
 
-          <p>
-            Our platform brings together the expertise, tools and guidance
-            <br class="desktop-break" />
-            businesses need to prepare, execute and navigate
-            <br class="desktop-break" />
-            their IPO journey with confidence.
-          </p>
-        </div>
+        <p>
+          Our platform brings together the expertise, tools and guidance
+          <br class="desktop-break" />
+          businesses need to prepare, execute and navigate
+          <br class="desktop-break" />
+          their IPO journey with confidence.
+        </p>
+      </div>
 
-        <!-- =====================================
+      <!-- =====================================
          APP SHOWCASE
     ====================================== -->
 
-        <div class="app-showcase">
-          <!-- LEFT FEATURES -->
-          <div class="feature-column feature-column-left">
-            <div class="feature-card feature-card-1">
-              <div class="feature-icon">
-                <img src="assets/ipo-person-graph.png" alt="" />
-              </div>
-
-              <span>IPO Readiness</span>
+      <div class="app-showcase">
+        <!-- LEFT FEATURES -->
+        <div class="feature-column feature-column-left">
+          <div class="feature-card feature-card-1">
+            <div class="feature-icon">
+              <img src="assets/ipo-person-graph.png" alt="" />
             </div>
 
-            <div class="feature-card feature-card-2">
-              <div class="feature-icon">
-                <img src="assets/documentation.png" alt="" />
-              </div>
-
-              <span>Documentation Support</span>
-            </div>
-
-            <div class="feature-card feature-card-3">
-              <div class="feature-icon">
-                <img src="assets/business-valuation.png" alt="" />
-              </div>
-
-              <span>Business Valuation</span>
-            </div>
-
-            <div class="feature-card feature-card-4">
-              <div class="feature-icon">
-                <img src="assets/money-ipo.png" alt="" />
-              </div>
-
-              <span>Financial Modelling</span>
-            </div>
+            <span>IPO Readiness</span>
           </div>
 
-          <!-- =====================================
-           PHONE
-      ====================================== -->
+          <div class="feature-card feature-card-2">
+            <div class="feature-icon">
+              <img src="assets/documentation.png" alt="" />
+            </div>
 
-          <div class="app-device-wrapper">
-            <!-- <div class="app-device"> -->
-            <!-- <div class="app-device-screen"> -->
-            <img
-              class="app-device-image"
-              src="assets/app-homepage-ios.webp"
-              alt="INDIA IPO application"
-            />
-            <!-- </div> -->
-            <!-- </div> -->
+            <span>Documentation Support</span>
           </div>
 
-          <!-- RIGHT FEATURES -->
-          <div class="feature-column feature-column-right">
-            <div class="feature-card feature-card-5">
-              <div class="feature-icon">
-                <img src="assets/ipo-currency.png" alt="" />
-              </div>
-
-              <span>Regulatory & Compliance Guidance</span>
+          <div class="feature-card feature-card-3">
+            <div class="feature-icon">
+              <img src="assets/business-valuation.png" alt="" />
             </div>
 
-            <div class="feature-card feature-card-6">
-              <div class="feature-icon">
-                <img src="assets/advisory-path.png" alt="" />
-              </div>
-
-              <span>IPO Planning</span>
-            </div>
-
-            <div class="feature-card feature-card-7">
-              <div class="feature-icon">
-                <img src="assets/ipo-listing.png" alt="" />
-              </div>
-
-              <span>Listing Support</span>
-            </div>
-
-            <div class="feature-card feature-card-8">
-              <div class="feature-icon">
-                <img src="assets/ipo-chart.png" alt="" />
-              </div>
-
-              <span>Post-Listing Support</span>
-            </div>
+            <span>Business Valuation</span>
           </div>
-        </div>
-      </div>
 
-      <!-- Curved bottom -->
-      <!-- <div class="app-section-curve"></div> -->
-    </section>
-
-    <!-- =========================================
-     SECTION 4 — INDIA IPO Feature grid
-========================================= -->
-
-    <section class="ipo-features-section" id="features">
-      <div class="ipo-features-container">
-        <!-- Heading -->
-        <div class="ipo-features-heading">
-          <span class="ipo-features-eyebrow">DISCOVER INDIA IPO</span>
-
-          <h2>
-            Everything You Need
-            <br />
-            <span>For Your IPO Journey.</span>
-          </h2>
-
-          <p>
-            From understanding IPO readiness to navigating the listing process,
-            <br class="desktop-break" />
-            INDIA IPO brings the essential tools and guidance together.
-          </p>
-        </div>
-
-        <!-- Features Layout -->
-        <div class="ipo-features-layout">
-          <!-- =====================================
-           FEATURE HIGHLIGHT
-      ====================================== -->
-
-          <article class="ipo-feature-highlight">
-            <div class="ipo-feature-highlight-icon">
+          <div class="feature-card feature-card-4">
+            <div class="feature-icon">
               <img src="assets/money-ipo.png" alt="" />
             </div>
 
-            <div class="ipo-feature-highlight-content">
-              <!-- <span class="ipo-feature-label">01</span> -->
+            <span>Financial Modelling</span>
+          </div>
+        </div>
 
-              <h3>
-                IPO
-                <br />
-                Readiness
-              </h3>
+        <!-- =====================================
+           PHONE
+      ====================================== -->
 
-              <p>
-                Understand where your business stands and what it takes to
-                become IPO ready.
-              </p>
+        <div class="app-device-wrapper">
+          <!-- <div class="app-device"> -->
+          <!-- <div class="app-device-screen"> -->
+          <img class="app-device-image" src="assets/app-homepage-ios.webp" alt="INDIA IPO application" />
+          <!-- </div> -->
+          <!-- </div> -->
+        </div>
 
-              <a href="#" class="ipo-feature-link">
-                Explore
-                <span>→</span>
-              </a>
+        <!-- RIGHT FEATURES -->
+        <div class="feature-column feature-column-right">
+          <div class="feature-card feature-card-5">
+            <div class="feature-icon">
+              <img src="assets/ipo-currency.png" alt="" />
             </div>
-          </article>
 
-          <!-- =====================================
+            <span>Regulatory & Compliance Guidance</span>
+          </div>
+
+          <div class="feature-card feature-card-6">
+            <div class="feature-icon">
+              <img src="assets/advisory-path.png" alt="" />
+            </div>
+
+            <span>IPO Planning</span>
+          </div>
+
+          <div class="feature-card feature-card-7">
+            <div class="feature-icon">
+              <img src="assets/ipo-listing.png" alt="" />
+            </div>
+
+            <span>Listing Support</span>
+          </div>
+
+          <div class="feature-card feature-card-8">
+            <div class="feature-icon">
+              <img src="assets/ipo-chart.png" alt="" />
+            </div>
+
+            <span>Post-Listing Support</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curved bottom -->
+    <!-- <div class="app-section-curve"></div> -->
+  </section>
+
+  <!-- =========================================
+     SECTION 4 — INDIA IPO Feature grid
+========================================= -->
+
+  <section class="ipo-features-section" id="features">
+    <div class="ipo-features-container">
+      <!-- Heading -->
+      <div class="ipo-features-heading">
+        <span class="ipo-features-eyebrow">DISCOVER INDIA IPO</span>
+
+        <h2>
+          Everything You Need
+          <br />
+          <span>For Your IPO Journey.</span>
+        </h2>
+
+        <p>
+          From understanding IPO readiness to navigating the listing process,
+          <br class="desktop-break" />
+          INDIA IPO brings the essential tools and guidance together.
+        </p>
+      </div>
+
+      <!-- Features Layout -->
+      <div class="ipo-features-layout">
+        <!-- =====================================
+           FEATURE HIGHLIGHT
+      ====================================== -->
+
+        <article class="ipo-feature-highlight">
+          <div class="ipo-feature-highlight-icon">
+            <img src="assets/money-ipo.png" alt="" />
+          </div>
+
+          <div class="ipo-feature-highlight-content">
+            <!-- <span class="ipo-feature-label">01</span> -->
+
+            <h3>
+              IPO
+              <br />
+              Readiness
+            </h3>
+
+            <p>
+              Understand where your business stands and what it takes to
+              become IPO ready.
+            </p>
+
+            <a href="#download" class="ipo-feature-link">
+              Explore
+              <span>→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- =====================================
            SUPPORTING FEATURES
       ====================================== -->
 
-          <div class="ipo-feature-cards">
-            <!-- CARD 1 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/jigyasa-bot.png" alt="" />
-              </div>
+        <div class="ipo-feature-cards">
+          <!-- CARD 1 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/jigyasa-bot.png" alt="" />
+            </div>
 
-              <div>
-                <h3>Jigyasa AI</h3>
+            <div>
+              <h3>Jigyasa AI</h3>
 
-                <p>
-                  Your AI-powered IPO assistant to understand IPO concepts,
-                  processes, eligibility, documentation and more.
-                </p>
-              </div>
+              <p>
+                Your AI-powered IPO assistant to understand IPO concepts,
+                processes, eligibility, documentation and more.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
 
-            <!-- CARD 2 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/ipo-person-graph.png" alt="" />
-              </div>
+          <!-- CARD 2 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/ipo-person-graph.png" alt="" />
+            </div>
 
-              <div>
-                <h3>IPO Consultancy</h3>
+            <div>
+              <h3>IPO Consultancy</h3>
 
-                <p>
-                  Get expert guidance across IPO planning, structuring,
-                  preparation and execution.
-                </p>
-              </div>
+              <p>
+                Get expert guidance across IPO planning, structuring,
+                preparation and execution.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
 
-            <!-- CARD 3 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/learn-icon.png" alt="" />
-              </div>
+          <!-- CARD 3 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/learn-icon.png" alt="" />
+            </div>
 
-              <div>
-                <h3>Learning Hub</h3>
+            <div>
+              <h3>Learning Hub</h3>
 
-                <p>
-                  Access educational content, reports, books, videos and
-                  IPO-focused knowledge.
-                </p>
-              </div>
+              <p>
+                Access educational content, reports, books, videos and
+                IPO-focused knowledge.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
 
-            <!-- CARD 4 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/ipo-chart.png" alt="" />
-              </div>
+          <!-- CARD 4 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/ipo-chart.png" alt="" />
+            </div>
 
-              <div>
-                <h3>IPO Eligibility Check</h3>
+            <div>
+              <h3>IPO Eligibility Check</h3>
 
-                <p>
-                  AI-assisted assessment to help you understand potential IPO
-                  eligibility.
-                </p>
-              </div>
+              <p>
+                AI-assisted assessment to help you understand potential IPO
+                eligibility.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
 
-            <!-- CARD 5 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/ipo-update.png" alt="" />
-              </div>
+          <!-- CARD 5 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/ipo-update.png" alt="" />
+            </div>
 
-              <div>
-                <h3>IPO Updates</h3>
+            <div>
+              <h3>IPO Updates</h3>
 
-                <p>
-                  Stay informed about upcoming IPOs, DRHP filings, approvals,
-                  launches and listings.
-                </p>
-              </div>
+              <p>
+                Stay informed about upcoming IPOs, DRHP filings, approvals,
+                launches and listings.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
 
-            <!-- CARD 6 -->
-            <article class="ipo-feature-card">
-              <div class="ipo-feature-card-icon">
-                <img src="assets/advisory-path.png" alt="" />
-              </div>
+          <!-- CARD 6 -->
+          <article class="ipo-feature-card">
+            <div class="ipo-feature-card-icon">
+              <img src="assets/advisory-path.png" alt="" />
+            </div>
 
-              <div>
-                <h3>Advisory</h3>
+            <div>
+              <h3>Advisory</h3>
 
-                <p>
-                  Move from learning to action with access to India IPO's
-                  advisory ecosystem.
-                </p>
-              </div>
+              <p>
+                Move from learning to action with access to India IPO's
+                advisory ecosystem.
+              </p>
+            </div>
 
-              <span class="ipo-card-arrow">↗</span>
-            </article>
-          </div>
+            <!-- <span class="ipo-card-arrow">↗</span> -->
+          </article>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- =========================================
+  <!-- =========================================
      SECTION 5 — INDIA IPO APP FEATURES 4cards
 ========================================= -->
 
-    <section class="business-features-section" id="business-features">
-      <div class="business-features-container">
-        <!-- Heading -->
-        <div class="business-features-heading">
-          <span class="business-features-eyebrow">INDIA IPO PLATFORM</span>
+  <section class="business-features-section" id="business-features">
+    <div class="business-features-container">
+      <!-- Heading -->
+      <div class="business-features-heading">
+        <span class="business-features-eyebrow">INDIA IPO PLATFORM</span>
 
-          <h2>
-            Everything Your Business Needs
-            <br />
-            <span>For Its IPO Journey.</span>
-          </h2>
+        <h2>
+          Everything Your Business Needs
+          <br />
+          <span>For Its IPO Journey.</span>
+        </h2>
 
-          <p>
-            Powerful tools and expert-led services designed to help
-            <br class="desktop-break" />
-            promoters prepare, execute and navigate their IPO journey.
-          </p>
+        <p>
+          Powerful tools and expert-led services designed to help
+          <br class="desktop-break" />
+          promoters prepare, execute and navigate their IPO journey.
+        </p>
+      </div>
+
+      <!-- Feature Cards -->
+      <div class="business-features-grid">
+        <!-- CARD 1 -->
+        <div class="business-feature-card">
+          <div class="business-feature-card-back"></div>
+
+          <div class="business-feature-card-front">
+            <div class="business-feature-icon">
+              <img src="assets/fun-quiz.jpg" alt="" />
+            </div>
+
+            <h3>Fun Quizzes</h3>
+
+            <p>
+              Test your knowledge, complete engaging quizzes and earn rewards
+              as you play.
+            </p>
+
+            <!-- <span href="#" class="ecosystem-link">
+                Talk to an Expert
+                <span>›</span>
+              </span> -->
+          </div>
         </div>
 
-        <!-- Feature Cards -->
-        <div class="business-features-grid">
-          <!-- CARD 1 -->
-          <a href="#" class="business-feature-card">
-            <div class="business-feature-card-back"></div>
+        <!-- CARD 2 -->
+        <div class="business-feature-card">
+          <div class="business-feature-card-back"></div>
 
-            <div class="business-feature-card-front">
-              <div class="business-feature-icon">
-                <img src="assets/fun-quiz.jpg" alt="" />
-              </div>
+          <div class="business-feature-card-front">
+            <div class="business-feature-icon">
+              <img src="assets/rupee.png" alt="" />
+            </div>
 
-              <h3>Fun Quizzes</h3>
+            <h3>Earn Points</h3>
 
-              <p>
-                Test your knowledge, complete engaging quizzes and earn rewards
-                as you play.
-              </p>
+            <p>
+              Complete activities and challenges to collect points and move
+              closer to exciting rewards.
+            </p>
 
-              <!-- <span href="#" class="ecosystem-link">
+            <!-- <span href="#" class="ecosystem-link">
                 Talk to an Expert
                 <span>›</span>
               </span> -->
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="business-feature-card">
+          <div class="business-feature-card-back"></div>
+
+          <div class="business-feature-card-front">
+            <div class="business-feature-icon">
+              <img src="assets/refer-a-friend.png" alt="" />
             </div>
-          </a>
 
-          <!-- CARD 2 -->
-          <a href="#" class="business-feature-card">
-            <div class="business-feature-card-back"></div>
+            <h3>Refer & Earn</h3>
 
-            <div class="business-feature-card-front">
-              <div class="business-feature-icon">
-                <img src="assets/rupee.png" alt="" />
-              </div>
+            <p>
+              Invite your friends to join the app and earn extra points for
+              every successful referral.
+            </p>
 
-              <h3>Earn Points</h3>
-
-              <p>
-                Complete activities and challenges to collect points and move
-                closer to exciting rewards.
-              </p>
-
-              <!-- <span href="#" class="ecosystem-link">
+            <!-- <span href="#" class="ecosystem-link">
                 Talk to an Expert
                 <span>›</span>
               </span> -->
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="business-feature-card">
+          <div class="business-feature-card-back"></div>
+
+          <div class="business-feature-card-front">
+            <div class="business-feature-icon">
+              <img src="assets/redeem-gift.png" alt="" />
             </div>
-          </a>
 
-          <!-- CARD 3 -->
-          <a href="#" class="business-feature-card">
-            <div class="business-feature-card-back"></div>
+            <h3>Redeem Rewards</h3>
 
-            <div class="business-feature-card-front">
-              <div class="business-feature-icon">
-                <img src="assets/refer-a-friend.png" alt="" />
-              </div>
+            <p>
+              Turn your points into exciting rewards and redeem them directly
+              from the app.
+            </p>
 
-              <h3>Refer & Earn</h3>
-
-              <p>
-                Invite your friends to join the app and earn extra points for
-                every successful referral.
-              </p>
-
-              <!-- <span href="#" class="ecosystem-link">
+            <!-- <span href="#" class="ecosystem-link">
                 Talk to an Expert
                 <span>›</span>
               </span> -->
-            </div>
-          </a>
-
-          <!-- CARD 4 -->
-          <a href="#" class="business-feature-card">
-            <div class="business-feature-card-back"></div>
-
-            <div class="business-feature-card-front">
-              <div class="business-feature-icon">
-                <img src="assets/redeem-gift.png" alt="" />
-              </div>
-
-              <h3>Redeem Rewards</h3>
-
-              <p>
-                Turn your points into exciting rewards and redeem them directly
-                from the app.
-              </p>
-
-              <!-- <span href="#" class="ecosystem-link">
-                Talk to an Expert
-                <span>›</span>
-              </span> -->
-            </div>
-          </a>
+          </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- =========================================
+  <!-- =========================================
      SECTION 6 — DOWNLOAD APP
 ========================================= -->
 
-    <section class="download-section" id="download">
-      <div class="download-container">
-        <!-- Decorative background -->
-        <div class="download-decoration"></div>
+  <section class="download-section" id="download">
+    <div class="download-container">
+      <!-- Decorative background -->
+      <div class="download-decoration"></div>
 
-        <!-- =====================================
+      <!-- =====================================
          LEFT CONTENT
     ====================================== -->
 
-        <div class="download-content">
-          <span class="download-eyebrow"> INDIA IPO ON MOBILE </span>
+      <div class="download-content">
+        <span class="download-eyebrow"> INDIA IPO ON MOBILE </span>
 
-          <h2>
-            Ready To Go Public?
-            <br />
-            <span>Start With INDIA IPO.</span>
-          </h2>
+        <h2>
+          Ready To Go Public?
+          <br />
+          <span>Start With INDIA IPO.</span>
+        </h2>
 
-          <p>
-            Check Your IPO Eligibility,
-            <br class="desktop-break" />
-            Readiness & Track Your IPO Journey Wherever You Are.
-          </p>
+        <p>
+          Check Your IPO Eligibility,
+          <br class="desktop-break" />
+          Readiness & Track Your IPO Journey Wherever You Are.
+        </p>
 
-          <!-- Store badges -->
-          <div class="download-stores">
-            <a
-              target="_blank"
-              href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
-              class="download-store"
-            >
-              <img
-                src="assets/google-play.png"
-                alt="Download INDIA IPO on Google Play"
-              />
-            </a>
+        <!-- Store badges -->
+        <div class="download-stores">
+          <a target="_blank" href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
+            class="download-store">
+            <img src="assets/google-play.png" alt="Download INDIA IPO on Google Play" />
+          </a>
 
-            <a
-              target="_blank"
-              href="https://apps.apple.com/us/app/india-ipo/id6753787520"
-              class="download-store"
-            >
-              <img
-                src="assets/app-store.png"
-                alt="Download INDIA IPO on the App Store"
-              />
-            </a>
-          </div>
+          <a target="_blank" href="https://apps.apple.com/us/app/india-ipo/id6753787520" class="download-store">
+            <img src="assets/app-store.png" alt="Download INDIA IPO on the App Store" />
+          </a>
         </div>
+      </div>
 
-        <!-- =====================================
+      <!-- =====================================
          RIGHT PHONE
     ====================================== -->
 
-        <div class="download-phone-wrapper">
-          <div class="download-phone">
-            <div class="download-phone-screen">
-              <!-- Phone heading -->
-              <div class="qr-heading">
-                <h3>Get INDIA IPO APP</h3>
+      <div class="download-phone-wrapper">
+        <div class="download-phone">
+          <div class="download-phone-screen">
+            <!-- Phone heading -->
+            <div class="qr-heading">
+              <h3>Get INDIA IPO APP</h3>
 
-                <p>Scan to download the app</p>
+              <p>Scan to download the app</p>
+            </div>
+
+            <!-- QR CODES -->
+            <div class="qr-container">
+              <!-- Android -->
+              <div class="qr-item">
+                <a target="_blank"
+                  href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
+                  class="qr-code">
+                  <img src="assets/playstore-qr.png" alt="Android download QR code" />
+                </a>
+
+                <span>Android</span>
               </div>
 
-              <!-- QR CODES -->
-              <div class="qr-container">
-                <!-- Android -->
-                <div class="qr-item">
-                  <a
-                    target="_blank"
-                    href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
-                    class="qr-code"
-                  >
-                    <img
-                      src="assets/playstore-qr.png"
-                      alt="Android download QR code"
-                    />
-                  </a>
+              <!-- iOS -->
+              <div class="qr-item">
+                <a target="_blank" href="https://apps.apple.com/us/app/india-ipo/id6753787520" class="qr-code">
+                  <img src="assets/appstore-qr.png" alt="iOS download QR code" />
+                </a>
 
-                  <span>Android</span>
-                </div>
-
-                <!-- iOS -->
-                <div class="qr-item">
-                  <a
-                    target="_blank"
-                    href="https://apps.apple.com/us/app/india-ipo/id6753787520"
-                    class="qr-code"
-                  >
-                    <img
-                      src="assets/appstore-qr.png"
-                      alt="iOS download QR code"
-                    />
-                  </a>
-
-                  <span>iOS</span>
-                </div>
+                <span>iOS</span>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- =========================================
+  <!-- =========================================
      SECTION 7 — FOOTER
 ========================================= -->
 
-    <footer class="site-footer">
-      <div class="footer-inner">
-        <!-- =====================================
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <!-- =====================================
          TOP FOOTER
     ====================================== -->
 
-        <div class="footer-top">
-          <!-- Brand -->
-          <div class="footer-brand">
-            <a href="#" class="footer-logo">
-              <img src="https://api.indiaipo.in/api/logo" alt="INDIA IPO" />
-            </a>
+      <div class="footer-top">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="https://api.indiaipo.in/api/logo" alt="INDIA IPO" />
+          </a>
 
-            <p>India's trusted IPO consultancy platform.</p>
-          </div>
-
-          <!-- =====================================
-           PRODUCT
-      ====================================== -->
-
-          <div class="footer-column">
-            <h3>Product</h3>
-
-            <a href="#download">INDIA IPO APP</a>
-            <a target="_blank" href="https://ipoworld.org/"
-              >IPO World Magazine</a
-            >
-            <a target="_blank" href="https://books.indiaipo.in/"
-              >INDIA IPO Books</a
-            >
-          </div>
-
-          <!-- =====================================
-           SERVICES
-      ====================================== -->
-
-          <!-- <div class="footer-column"> -->
-          <!--   <h3>Services</h3> -->
-          <!---->
-          <!--   <a href="#consultancy">IPO Consultancy</a> -->
-          <!--   <a href="#reporter">Business Intelligence</a> -->
-          <!--   <a href="#magazines">Magazines</a> -->
-          <!--   <a href="#ipo">Business Insights</a> -->
-          <!-- </div> -->
-
-          <!-- =====================================
-           RESOURCES
-      ====================================== -->
-
-          <div class="footer-column">
-            <h3>Resources</h3>
-
-            <a target="_blank" href="https://www.indiaipo.in/news"
-              >IPO News & Updates</a
-            >
-            <a target="_blank" href="https://www.indiaipo.in/ipo-video-updates"
-              >Market Insights</a
-            >
-            <a target="_blank" href="https://www.indiaipo.in/faqs">FAQs</a>
-            <a target="_blank" href="https://www.indiaipo.in/contact"
-              >Contact Us</a
-            >
-          </div>
-
-          <!-- =====================================
-           LEGAL
-      ====================================== -->
-
-          <div class="footer-column">
-            <h3>Legal</h3>
-
-            <a target="_blank" href="https://www.indiaipo.in/privacypolicy"
-              >Privacy Policy</a
-            >
-            <a target="_blank" href="https://www.indiaipo.in/terms-conditions"
-              >Terms and Conditions</a
-            >
-            <a target="_blank" href="https://www.indiaipo.in/disclaimer"
-              >Disclaimer</a
-            >
-          </div>
-
-          <!-- =====================================
-           SOCIAL + APP
-      ====================================== -->
-
-          <div class="footer-social">
-            <h3>Follow Us</h3>
-
-            <div class="social-links">
-              <a
-                href="https://www.instagram.com/india_ipo1"
-                aria-label="Instagram"
-              >
-                <img src="assets/instagram.svg" alt="" />
-              </a>
-
-              <a
-                target="_blank"
-                href="https://www.linkedin.com/company/india-ipo/"
-                aria-label="LinkedIn"
-              >
-                <img src="assets/linkedin.svg" alt="" />
-              </a>
-
-              <a
-                target="_blank"
-                href="https://www.youtube.com/@IndiaIPOofficial"
-                aria-label="YouTube"
-              >
-                <img src="assets/youtube.svg" alt="" />
-              </a>
-
-              <a
-                target="_blank"
-                href="https://www.facebook.com/01indiapo"
-                aria-label="facebook"
-              >
-                <img src="assets/facebook.svg" alt="" />
-              </a>
-
-              <a target="_blank" href="https://x.com/india_ipo1" aria-label="X">
-                <img src="assets/x.svg" alt="" />
-              </a>
-            </div>
-
-            <div class="footer-store-buttons">
-              <a
-                target="_blank"
-                href="https://apps.apple.com/us/app/india-ipo/id6753787520"
-              >
-                <img
-                  src="assets/app-store.png"
-                  alt="Download on the App Store"
-                />
-              </a>
-
-              <a
-                target="_blank"
-                href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share"
-              >
-                <img src="assets/google-play.png" alt="Get it on Google Play" />
-              </a>
-            </div>
-          </div>
+          <p>India's trusted IPO consultancy platform.</p>
         </div>
 
         <!-- =====================================
+           PRODUCT
+      ====================================== -->
+
+        <div class="footer-column">
+          <h3>Product</h3>
+
+          <a href="#download">INDIA IPO APP</a>
+          <a target="_blank" href="https://ipoworld.org/">IPO World Magazine</a>
+          <a target="_blank" href="https://books.indiaipo.in/">INDIA IPO Books</a>
+        </div>
+
+        <!-- =====================================
+           SERVICES
+      ====================================== -->
+
+        <!-- <div class="footer-column"> -->
+        <!--   <h3>Services</h3> -->
+        <!---->
+        <!--   <a href="#consultancy">IPO Consultancy</a> -->
+        <!--   <a href="#reporter">Business Intelligence</a> -->
+        <!--   <a href="#magazines">Magazines</a> -->
+        <!--   <a href="#ipo">Business Insights</a> -->
+        <!-- </div> -->
+
+        <!-- =====================================
+           RESOURCES
+      ====================================== -->
+
+        <div class="footer-column">
+          <h3>Resources</h3>
+
+          <a target="_blank" href="https://www.indiaipo.in/news">IPO News & Updates</a>
+          <a target="_blank" href="https://www.indiaipo.in/ipo-video-updates">Market Insights</a>
+          <a target="_blank" href="https://www.indiaipo.in/faqs">FAQs</a>
+          <a target="_blank" href="https://www.indiaipo.in/contact">Contact Us</a>
+        </div>
+
+        <!-- =====================================
+           LEGAL
+      ====================================== -->
+
+        <div class="footer-column">
+          <h3>Legal</h3>
+
+          <a target="_blank" href="https://www.indiaipo.in/privacypolicy">Privacy Policy</a>
+          <a target="_blank" href="https://www.indiaipo.in/terms-conditions">Terms and Conditions</a>
+          <a target="_blank" href="https://www.indiaipo.in/disclaimer">Disclaimer</a>
+        </div>
+
+        <!-- =====================================
+           SOCIAL + APP
+      ====================================== -->
+
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/india_ipo1" aria-label="Instagram">
+              <img src="assets/instagram.svg" alt="" />
+            </a>
+
+            <a target="_blank" href="https://www.linkedin.com/company/india-ipo/" aria-label="LinkedIn">
+              <img src="assets/linkedin.svg" alt="" />
+            </a>
+
+            <a target="_blank" href="https://www.youtube.com/@IndiaIPOofficial" aria-label="YouTube">
+              <img src="assets/youtube.svg" alt="" />
+            </a>
+
+            <a target="_blank" href="https://www.facebook.com/01indiapo" aria-label="facebook">
+              <img src="assets/facebook.svg" alt="" />
+            </a>
+
+            <a target="_blank" href="https://x.com/india_ipo1" aria-label="X">
+              <img src="assets/x.svg" alt="" />
+            </a>
+          </div>
+
+          <div class="footer-store-buttons">
+            <a target="_blank" href="https://apps.apple.com/us/app/india-ipo/id6753787520">
+              <img src="assets/app-store.png" alt="Download on the App Store" />
+            </a>
+
+            <a target="_blank" href="https://play.google.com/store/apps/details?id=com.indiaipo&pcampaignid=web_share">
+              <img src="assets/google-play.png" alt="Get it on Google Play" />
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- =====================================
          FOOTER BOTTOM
     ====================================== -->
 
-        <div class="footer-bottom">
-          <p>© 2026 INDIA IPO. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>© 2026 INDIA IPO. All rights reserved.</p>
 
-          <p class="footer-disclaimer">
-            INDIA IPO provides business and IPO advisory information for general
-            informational purposes only. Capital-market and regulatory decisions
-            should be made with appropriate professional advice.
-          </p>
-        </div>
+        <p class="footer-disclaimer">
+          INDIA IPO provides business and IPO advisory information for general
+          informational purposes only. Capital-market and regulatory decisions
+          should be made with appropriate professional advice.
+        </p>
       </div>
-    </footer>
+    </div>
+  </footer>
 
-    <script src="script.js"></script>
-  </body>
+  <script src="script.js"></script>
+</body>
+
 </html>
